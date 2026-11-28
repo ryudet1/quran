@@ -1,0 +1,29 @@
+{
+  "id": "./",
+  "name": "القرآن الكريم | مصحف المدينة والتجويد",
+  "short_name": "القرآن الكريم",
+  "description": "تطبيق القرآن الكريم بخط مصحف المدينة مع التجويد الملون، التفسير الميسر، التلاوات الصوتية كلمة بكلمة، نظام الختمة، وحفظ العلامات.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#11181c",
+  "theme_color": "#1f2125",
+  "categories": ["books", "education", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
